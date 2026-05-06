@@ -76,6 +76,8 @@ Para acceder seleccioná el rol deseado en el formulario de login:
 
 ## 📁 Estructura del proyecto
 
+```
+
 src/
 ├── data/
 │   └── data.ts                 ← productos, getProducts() y getCategories()
@@ -122,3 +124,4 @@ src/
 ├── package.json                ← dependencias y scripts
 └── README.md                   ← este archivo
 
+```
