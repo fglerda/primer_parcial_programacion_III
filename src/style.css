@@ -1,0 +1,498 @@
+/* Configuración General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+header {
+    background-color: #e67e22; /* Un naranja gastronómico */
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Layout Principal */
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Grilla de Productos */
+#contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px 0;
+}
+
+/* Tarjeta de Producto */
+.tarjeta-producto {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-producto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /* Para que las fotos no se deformen */
+    border-radius: 8px;
+}
+
+.tarjeta-producto h3 {
+    margin: 15px 0 10px;
+    font-size: 1.25rem;
+}
+
+.tarjeta-producto p {
+    font-size: 0.9rem;
+    color: #666;
+    flex-grow: 1; /* Hace que todos los botones queden alineados abajo */
+}
+
+#btnLimpiar {
+    background-color: #95a5a6; /* Gris */
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+#btnLimpiar:hover {
+    background-color: #7f8c8d;
+}
+
+/* Botón de Agregar */
+.tarjeta-producto button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.tarjeta-producto button:hover {
+    background-color: #219150;
+}
+
+/* Sidebar de Categorías */
+aside {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside li {
+    margin-bottom: 8px;
+}
+
+aside a {
+    color: #e67e22;
+    text-decoration: none;
+}
+
+/* Footer Responsive */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 2rem 0;
+    margin-top: 40px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap; /* Permite que los elementos bajen en pantallas chicas */
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+}
+
+/* Estilos específicos para la Tabla de Admin */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Quita el espacio doble entre bordes */
+    margin: 20px 0;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden; /* Para que las esquinas redondeadas funcionen */
+}
+
+thead {
+    background-color: #2c3e50;
+    color: white;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1; /* Efecto de cebra al pasar el mouse */
+}
+
+/* Miniaturas de imágenes en la tabla */
+table img {
+    border-radius: 4px;
+    object-fit: cover;
+    height: 50px;
+    width: 70px;
+}
+
+/* Botones de acción (Editar/Borrar) */
+td button {
+    padding: 6px 10px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+td button:first-child {
+    background-color: #3498db; /* Azul para editar */
+    color: white;
+}
+
+td button:last-child {
+    background-color: #e74c3c; /* Rojo para borrar */
+    color: white;
+}
+
+td button:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+/* Estilo para el Formulario de Agregado Rápido en el PANEL deADMINISTRACION*/
+details {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-top: 20px;
+}
+
+summary {
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: #e67e22;
+    padding: 10px;
+}
+
+fieldset {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+    color: #555;
+}
+
+/* Inputs del Formulario Admin */
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Muy importante para que no se desborden */
+}
+
+/* Estilo responsivo para tablas en móviles */
+@media (max-width: 768px) {
+    table {
+        display: block;
+        overflow-x: auto; /* Permite scroll lateral si la tabla es muy ancha */
+    }
+}
+
+/* Estilos de Iconos */
+.social-links a {
+    color: white;
+    font-size: 1.8rem;
+    margin: 0 10px;
+    transition: transform 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+}
+
+.social-links .whatsapp:hover {
+    color: #25d366;
+    transform: scale(1.2);
+}
+
+.social-links .instagram:hover {
+    color: #e1306c;
+    transform: scale(1.2);
+}
+
+.social-links .gmail:hover {
+    color: #db4437; /* Rojo Gmail */
+    transform: scale(1.2);
+}
+
+/* Media Query para celulares */
+@media (max-width: 600px) {
+    .footer-content {
+        flex-direction: column;
+    }
+    
+    #contenedor-productos {
+        grid-template-columns: 1fr; /* Una sola columna en móviles */
+    }
+}
+
+/* Estilos para Login y Registro */
+form fieldset {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+form button[type="submit"],
+form button {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+
+form button:hover {
+    background-color: #d35400;
+}
+
+form p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+form p a {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+/* Estilos para el NavBar */
+nav button {
+    background: none;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 0;
+}
+
+nav button:hover {
+    text-decoration: underline;
+}
+
+/* Login */
+.page-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.page-login form {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.page-login form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+.page-login form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+.page-login form button[type="submit"] {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 25px;
+    font-size: 1rem;
+}
+
+.page-login form button[type="submit"]:hover {
+    background-color: #d35400;
+}
+
+/* Footer fijo al fondo - solo carrito */
+.page-cart {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-cart main {
+    flex: 1;
+}
+
+/* Carrito */
+.carrito-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 15px;
+    margin-bottom: 15px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.carrito-item img {
+    width: 100px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.carrito-item h3 {
+    margin: 0 0 5px 0;
+    font-size: 1rem;
+}
+
+.carrito-item p {
+    margin: 3px 0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.carrito-item .btn-eliminar {
+    margin-left: auto;
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.btn-restar, .btn-sumar {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 2px 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#total-container {
+    max-width: 700px;
+    margin: 20px auto;
+    text-align: right;
+}
+
+#btnVaciar {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btnVaciar:hover {
+    background-color: #c0392b;
+}

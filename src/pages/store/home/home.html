@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Store - Catálogo</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Food Store</h1>
+        <nav>
+            <ul>
+                <li><a href="/src/pages/store/home/home.html">Inicio</a></li>
+                <li><a href="../cart/cart.html">🛒 Carrito</a></li>
+                <li><button id="btnLogout">Cerrar sesión</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <aside>
+        <h2>Categorías</h2>
+        <ul id="lista-categorias">
+            <li><a href="#" data-categoria="todas">Todas</a></li>
+        </ul>
+    </aside>
+
+    <main>
+        <form id="form-busqueda">
+            <label for="buscarProducto">Buscar producto:</label>
+            <input id="buscarProducto" type="text" placeholder="Ej: Hamburguesa">
+            <button type="submit">Buscar</button>
+            <button type="button" id="btnLimpiar">Limpiar</button>
+        </form>
+
+        <h2>Productos</h2>
+        <section id="contenedor-productos"></section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <p>&copy; 2026 Food Store - UTN</p>
+            </div>
+            <div class="footer-section social-links">
+                <a href="https://wa.me/123456789" target="_blank" class="whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/foodstore" target="_blank" class="instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="mailto:info@foodstore.com" target="_blank" class="gmail">
+                    <i class="fas fa-envelope-open"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="./home.ts"></script>
+</body>
+</html>

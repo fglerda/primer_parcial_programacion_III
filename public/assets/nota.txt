@@ -1,0 +1,2 @@
+//resetear el navegador. ejecucion en la consola del navegador
+localStorage.removeItem("productos");

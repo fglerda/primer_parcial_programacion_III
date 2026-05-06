@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Store - Carrito</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="page-cart">
+    <header>
+        <h1>Food Store</h1>
+        <nav>
+            <ul>
+                <li><a href="../home/home.html">← Volver al catálogo</a></li>
+                <li><button id="btnLogout">Cerrar sesión</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Mi Carrito</h2>
+
+        <div id="contenedor-carrito"></div>
+
+        <div id="total-container">
+            <h3>Total: $<span id="total">0.00</span></h3>
+            <button id="btnVaciar">🗑️ Vaciar carrito</button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <p>&copy; 2026 Food Store - UTN</p>
+            </div>
+            <div class="footer-section social-links">
+                <a href="https://wa.me/123456789" target="_blank" class="whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/foodstore" target="_blank" class="instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="mailto:info@foodstore.com" target="_blank" class="gmail">
+                    <i class="fas fa-envelope-open"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="./cart.ts"></script>
+</body>
+</html>

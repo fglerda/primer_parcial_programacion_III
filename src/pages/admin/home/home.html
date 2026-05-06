@@ -1,17 +1,88 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Panel Admin - Food Store</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
-
 <body>
-    <h1>Hola desde la vista de admin</h1>
-    <button id="logoutButton">Logout</button>
+    <header>
+        <h1>Panel de Administración</h1>
+        <nav>
+            <ul>
+                <li><a href="/src/pages/store/home/home.html">Ver tienda</a></li>
+                <li><button id="logoutButton">Cerrar sesión</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Tabla de gestión</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Imagen</th>
+                    <th>Nombre</th>
+                    <th>Categoría</th>
+                    <th>Precio</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-productos"></tbody>
+        </table>
+
+        <details>
+            <summary><strong>➕ Agregar Producto</strong></summary>
+            <fieldset>
+                <legend>Datos del producto</legend>
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Ej: Hot Dog">
+                <br><br>
+
+                <label for="descripcion">Descripción:</label>
+                <input type="text" id="descripcion" placeholder="Ej: Hot dog con mostaza y ketchup">
+                <br><br>
+
+                <label for="precio">Precio:</label>
+                <input type="number" id="precio" step="0.01" placeholder="Ej: 3.99">
+                <br><br>
+
+                <label for="categoria">Categoría:</label>
+                <input type="text" id="categoria" placeholder="Ej: Hamburguesas">
+                <br><br>
+
+                <label for="imagen">URL de imagen:</label>
+                <input type="text" id="imagen" placeholder="Ej: /assets/hotdog.jpg">
+                <br><br>
+
+                <button id="btnAgregar">➕ Agregar Producto</button>
+            </fieldset>
+        </details>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <p>&copy; 2026 Food Store - UTN</p>
+            </div>
+            <div class="footer-section social-links">
+                <a href="https://wa.me/123456789" target="_blank" class="whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/foodstore" target="_blank" class="instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="mailto:info@foodstore.com" target="_blank" class="gmail">
+                    <i class="fas fa-envelope-open"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
     <script type="module" src="./home.ts"></script>
 </body>
-
-
 </html>
