@@ -1,3 +1,4 @@
+//Logica principal del catalogo
 import { getProducts, getCategories, initProducts } from "../../../data/data";
 import type { Product } from "../../../types/product";
 import type { CartItem } from "../../../types/product";
@@ -22,7 +23,7 @@ if (usuario) {
     }
 }
 
-// Logout
+// Logout .
 const btnLogout = document.getElementById("btnLogout");
 btnLogout?.addEventListener("click", () => {
     removeUser();
@@ -36,7 +37,7 @@ const inputBusqueda = document.getElementById("buscarProducto") as HTMLInputElem
 const formBusqueda = document.getElementById("form-busqueda");
 const btnLimpiar = document.getElementById("btnLimpiar");
 
-// Cargar categorías
+// Cargar categorías ..
 const cargarCategorias = () => {
     const categorias = getCategories();
     categorias.forEach(cat => {
@@ -61,7 +62,7 @@ const cargarCategorias = () => {
     });
 };
 
-// Agregar al carrito
+// Agregar al carrito .
 const agregarAlCarrito = (producto: Product) => {
     const carritoRaw = localStorage.getItem("carrito");
     const carrito: CartItem[] = carritoRaw ? JSON.parse(carritoRaw) : [];
@@ -105,7 +106,7 @@ const renderizarProductos = (lista: Product[]) => {
     });
 };
 
-// Búsqueda
+// Búsqueda .
 formBusqueda?.addEventListener("submit", (e) => {
     e.preventDefault();
     const termino = inputBusqueda.value.toLowerCase().trim();
@@ -116,7 +117,7 @@ formBusqueda?.addEventListener("submit", (e) => {
     renderizarProductos(filtrados);
 });
 
-// Limpiar búsqueda
+// Limpiar búsqueda .
 btnLimpiar?.addEventListener("click", () => {
     inputBusqueda.value = "";
     renderizarProductos(getProducts());

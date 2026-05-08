@@ -4,6 +4,11 @@
 **Materia:** Programación III - Tecnicatura Universitaria en Programación (UTN)
 
 ---
+## Link al video explicativo
+
+https://www.youtube.com/watch?v=h2prFJnug2w
+
+---
 
 ## 📋 Descripción
 
@@ -18,7 +23,7 @@ los productos.
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/chiro45/proteger_rutas
+git clone https://github.com/fglerda/primer_parcial_programacion_III.git
 cd proteger_rutas
 ```
 

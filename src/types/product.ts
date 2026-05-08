@@ -1,6 +1,6 @@
 import type{ Icategoria } from "./categoria";
 
-export interface Product {
+export interface Product { //Estructura de productos
     id: number;
     nombre: string;
     descripcion: string;
@@ -9,7 +9,7 @@ export interface Product {
     imagen: string;
 }
 
-export interface CartItem {
+export interface CartItem { //Producto + cantidad dentro del carrito
     producto: Product;
     cantidad: number;
 }

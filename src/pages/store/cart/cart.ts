@@ -20,23 +20,23 @@ const contenedor = document.getElementById("contenedor-carrito");
 const totalSpan = document.getElementById("total");
 const btnVaciar = document.getElementById("btnVaciar");
 
-// Obtener carrito del localStorage
+// Obtener carrito del localStorage .
 const obtenerCarrito = (): CartItem[] => {
     const raw = localStorage.getItem("carrito");
     return raw ? JSON.parse(raw) : [];
 };
 
-// Guardar carrito
+// Guardar carrito ..
 const guardarCarrito = (carrito: CartItem[]) => {
     localStorage.setItem("carrito", JSON.stringify(carrito));
 };
 
-// Calcular total
+// Calcular total ...
 const calcularTotal = (carrito: CartItem[]): number => {
     return carrito.reduce((acc, item) => acc + item.producto.precio * item.cantidad, 0);
 };
 
-// Renderizar carrito
+// Renderizar carrito ....
 const renderizarCarrito = () => {
     const carrito = obtenerCarrito();
 
@@ -74,7 +74,7 @@ const renderizarCarrito = () => {
         totalSpan.textContent = calcularTotal(carrito).toFixed(2);
     }
 
-    // Eventos botones
+    // Eventos botones ...
     document.querySelectorAll(".btn-sumar").forEach(btn => {
         btn.addEventListener("click", (e) => {
             const index = parseInt((e.target as HTMLElement).dataset.index || "0");
@@ -110,7 +110,7 @@ const renderizarCarrito = () => {
     });
 };
 
-// Vaciar carrito
+// Vaciar carrito ....
 btnVaciar?.addEventListener("click", () => {
     guardarCarrito([]);
     renderizarCarrito();

@@ -1,3 +1,4 @@
+//Productos del sistema
 import type { Product } from "../types/product";
 import type { Icategoria } from "../types/categoria";
 
@@ -76,7 +77,7 @@ const PRODUCTS_DEFAULT: Product[] = [
     }
 ];
 
-// Inicializa localStorage con productos default si está vacío
+// Inicializa localStorage con productos default si está vacío .
 export const initProducts = (): void => {
     const raw = localStorage.getItem("productos");
     if (!raw) {
@@ -84,13 +85,13 @@ export const initProducts = (): void => {
     }
 };
 
-// Obtiene todos los productos desde localStorage
+// Obtiene todos los productos desde localStorage .
 export const getProducts = (): Product[] => {
     const raw = localStorage.getItem("productos");
     return raw ? JSON.parse(raw) : PRODUCTS_DEFAULT;
 };
 
-// Agrega un producto nuevo
+// Agrega un producto nuevo .
 export const addProduct = (producto: Product): void => {
     const productos = getProducts();
     localStorage.setItem("productos", JSON.stringify([...productos, producto]));
